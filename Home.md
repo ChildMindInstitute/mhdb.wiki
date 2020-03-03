@@ -1,5 +1,3 @@
-![mhdb-logo](mhdb-logo.png)
-
 ### Table of Contents
 * [Goals](#goals)
 * [Future considerations](#future-considerations)
