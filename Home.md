@@ -13,7 +13,7 @@ The Mental Health Database (mhdb) includes modules:
   - Physical **measures** and sensors (mhdb-measures)
   
 The database is licensed under the terms of the Creative Commons Attribution 4.0 International 
-(CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license,
 and was created by [Arno Klein](https://binarybottle.com) at the [MATTER Lab](https://matter.childmind.org) 
 of the Child Mind Institute. 
 
