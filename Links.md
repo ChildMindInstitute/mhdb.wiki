@@ -9,13 +9,13 @@
   * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
-  * [reasoners](#reasoners)
   * [graph analysis](#graph-analysis)
   * [linked data interfaces](#linked-data-interfaces)
   * [linked data bibliography](#linked-data-bibliography)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
 * [Text-based adventure games](#text-based-adventure-games)
+* [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
 
 ### Example of MHDB
@@ -28,8 +28,8 @@
 #### learn
   - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
-  - [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/#htoc10)
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
+  - [How to Publish Linked Data on the Web](http://wifo5-03.informatik.uni-mannheim.de/bizer/pub/LinkedDataTutorial/)
   - [Best Practice Recipes for Publishing RDF Vocabularies](https://www.w3.org/TR/swbp-vocab-pub/)
 
 #### multi-purpose
@@ -43,8 +43,10 @@
   - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
+  - [JSON-LD validator](https://json-ld.org/playground/)
   - RDF converters: [tarql](https://tarql.github.io/) (csv files [tested 2019-04]), [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html), and [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - RDF validator: [Validata](https://www.w3.org/2015/03/ShExValidata/)
+    - [Book on validating RDF](http://book.validatingrdf.com/)
   - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
   - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
@@ -52,6 +54,8 @@
   - [Datahub](https://datahub.io/): find, share, and publish data
   - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
   - [PURL](https://archive.org/services/purl/): create persistent URLs
+  - [OnToology](http://ontoology.linkeddata.es/): generates documentation, diagrams and evaluation report for ontologies
+  - [Widoco](https://github.com/dgarijo/Widoco): wizard for documenting ontologies
   - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
 
 #### vocabularies
@@ -178,6 +182,10 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
     - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
   - _The Oregon Trail_
     - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
+
+### Cognitive Atlas
+[Cognitive Atlas](https://www.cognitiveatlas.org/)
+  - [Documentation](https://cogat-python.readthedocs.io/en/latest/)
 
 ### Child Mind Institute's Symptom checker
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
