@@ -11,7 +11,6 @@
   * [ontologies and reasoners](#ontologies-and-reasoners)
   * [graph analysis](#graph-analysis)
   * [linked data interfaces](#linked-data-interfaces)
-  * [linked data bibliography](#linked-data-bibliography)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
 * [Text-based adventure games](#text-based-adventure-games)
@@ -26,6 +25,7 @@
 ### Linked data
 
 #### learn
+  - [Zotero public library](https://www.zotero.org/groups/2461213/linked-data)
   - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
