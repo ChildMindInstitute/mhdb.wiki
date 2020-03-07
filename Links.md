@@ -4,13 +4,12 @@
 * [Linked data](#linked-data)
   * [learning](#learn)
   * [tools](#tools)
-    * [query](#query)
-  * [rdf tools](#rdf-tools)
-  * [rdf online](#rdf-online)
+    * [query tools](#query)
+    * [rdf tools](#rdf-tools)
+    * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
-  * [graph analysis](#graph-analysis)
-  * [linked data interfaces](#linked-data-interfaces)
+  * [interfaces](#linked-data-interfaces)
 * [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
 * [Miscellaneous](#Miscellaneous)
@@ -38,16 +37,15 @@
     - [bio2rdf query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
     - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
     - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
-
-#### rdf tools
-  - [JSON-LD validator](https://json-ld.org/playground/)
-  - RDF converters: [tarql](https://tarql.github.io/) (csv files [tested 2019-04]), [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html), and [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - RDF validator: 
-    - [TrueValidator](https://github.com/IDLabResearch/TurtleValidator) -- fast command-line tool
-    - [Validata](https://www.w3.org/2015/03/ShExValidata/) -- online for smaller files
-    - [Book on validating RDF](http://book.validatingrdf.com/)
-  - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
-  - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
+  - rdf tools
+    - [JSON-LD validator](https://json-ld.org/playground/)
+    - RDF converters: [tarql](https://tarql.github.io/) (csv files [tested 2019-04]), [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html), and [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
+    - RDF validator: 
+      - [TrueValidator](https://github.com/IDLabResearch/TurtleValidator) -- fast command-line tool
+      - [Validata](https://www.w3.org/2015/03/ShExValidata/) -- online for smaller files
+      - [Book on validating RDF](http://book.validatingrdf.com/)
+    - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
+    - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
 #### rdf online
   - [Datahub](https://datahub.io/): find, share, and publish data
@@ -73,11 +71,6 @@
   - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
   - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
 
-#### graph analysis
-  - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
-  - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
-  - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
-
 #### linked data interfaces
   - [ResearchSpace](https://public.researchspace.org/resource/Start)
     - Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
@@ -96,6 +89,10 @@
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
 
 ### Miscellaneous
+  - Graph analysis
+    - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
+    - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
+    - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
   - Natural Language Processing
     - Natural Language Toolkit (NLTK)
       - [NLTK Book](http://www.nltk.org/book/)
