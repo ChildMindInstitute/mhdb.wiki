@@ -4,9 +4,9 @@
 * [Linked data](#linked-data)
   * [learning](#learn)
   * [tools](#tools)
-  * [putting rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
+  * [putting rdf online](#rdf-online)
   * [interfaces](#linked-data-interfaces)
 * [Cognitive Atlas](#cognitive-atlas)
 * [Symptom checker](#symptom-checker)
@@ -47,14 +47,6 @@
     - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
     - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
-#### putting rdf online
-  - [Datahub](https://datahub.io/): find, share, and publish data
-  - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
-  - [PURL](https://archive.org/services/purl/): create persistent URLs
-  - [OnToology](http://ontoology.linkeddata.es/): generates documentation, diagrams and evaluation report for ontologies
-  - [Widoco](https://github.com/dgarijo/Widoco): wizard for documenting ontologies
-  - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
-
 #### vocabularies
   - [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/)
   - [Prefix.cc](http://prefix.cc/): namespace lookup for RDF developers
@@ -70,6 +62,14 @@
   - [Bio2RDF](http://download.bio2rdf.org/files/release/3/release.html) biology ontologies, including [PubMed](http://download.bio2rdf.org/files/release/3/pubmed/pubmed.html)
   - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
   - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
+
+#### putting rdf online
+  - [Datahub](https://datahub.io/): find, share, and publish data
+  - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
+  - [PURL](https://archive.org/services/purl/): create persistent URLs
+  - [OnToology](http://ontoology.linkeddata.es/): generates documentation, diagrams and evaluation report for ontologies
+  - [Widoco](https://github.com/dgarijo/Widoco): wizard for documenting ontologies
+  - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
 
 #### linked data interfaces
   - [ResearchSpace](https://public.researchspace.org/resource/Start)
