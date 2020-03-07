@@ -12,6 +12,8 @@
 * [Symptom checker](#symptom-checker)
 * [Analysis methods](#analysis-methods)
 
+-- Please help keep the following links up-to-date! --
+
 ### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
   - [Example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
