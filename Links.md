@@ -4,15 +4,13 @@
 * [Linked data](#linked-data)
   * [learning](#learn)
   * [tools](#tools)
-    * [query tools](#query)
-    * [rdf tools](#rdf-tools)
-    * [rdf online](#rdf-online)
+  * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
   * [interfaces](#linked-data-interfaces)
 * [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
-* [Miscellaneous](#Miscellaneous)
+* [Analysis methods](#analysis-methods)
 
 ### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
@@ -88,7 +86,7 @@
 ### Child Mind Institute's Symptom checker
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
 
-### Miscellaneous
+### Analysis methods
   - Graph analysis
     - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
     - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
