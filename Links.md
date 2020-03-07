@@ -2,9 +2,9 @@
 
 * [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
-  * [learn](#learn)
-  * [multi-purpose](#multi-purpose)
-  * [query](#query)
+  * [learning](#learn)
+  * [tools](#tools)
+    * [query](#query)
   * [rdf tools](#rdf-tools)
   * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
@@ -22,7 +22,7 @@
 
 ### Linked data
 
-#### learn
+#### learning
   - [Zotero public library](https://www.zotero.org/groups/2461213/linked-data)
   - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
@@ -30,15 +30,14 @@
   - [How to Publish Linked Data on the Web](http://wifo5-03.informatik.uni-mannheim.de/bizer/pub/LinkedDataTutorial/)
   - [Best Practice Recipes for Publishing RDF Vocabularies](https://www.w3.org/TR/swbp-vocab-pub/)
 
-#### multi-purpose
+#### tools
   - [Protégé](http://protege.stanford.edu/)
   - [GraphDB](http://graphdb.ontotext.com/)
-
-#### query
-  - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
-  - [bio2rdf query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
-  - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
-  - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
+  - query
+    - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
+    - [bio2rdf query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
+    - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
+    - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
   - [JSON-LD validator](https://json-ld.org/playground/)
