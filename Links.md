@@ -14,7 +14,7 @@
 * [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
 * [Natural Language Processing](#natural-language-processing)
-* [Probabilistic Programming](#probabilistic-programming)
+* [Miscellaneous](#Miscellaneous)
 
 ### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
