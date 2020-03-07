@@ -4,12 +4,12 @@
 * [Linked data](#linked-data)
   * [learning](#learn)
   * [tools](#tools)
-  * [rdf online](#rdf-online)
+  * [putting rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
   * [interfaces](#linked-data-interfaces)
 * [Cognitive Atlas](#cognitive-atlas)
-* [Child Mind Institute's Symptom checker](#symptom-checker)
+* [Symptom checker](#symptom-checker)
 * [Analysis methods](#analysis-methods)
 
 ### Example of MHDB
@@ -30,7 +30,7 @@
 #### tools
   - [Protégé](http://protege.stanford.edu/)
   - [GraphDB](http://graphdb.ontotext.com/)
-  - query
+  - query tools
     - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
     - [bio2rdf query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
     - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
@@ -45,7 +45,7 @@
     - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
     - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
-#### rdf online
+#### putting rdf online
   - [Datahub](https://datahub.io/): find, share, and publish data
   - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
   - [PURL](https://archive.org/services/purl/): create persistent URLs
@@ -83,7 +83,7 @@
 [Cognitive Atlas](https://www.cognitiveatlas.org/)
   - [Documentation](https://cogat-python.readthedocs.io/en/latest/)
 
-### Child Mind Institute's Symptom checker
+### Symptom checker
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
 
 ### Analysis methods
