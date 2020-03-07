@@ -13,7 +13,6 @@
   * [linked data interfaces](#linked-data-interfaces)
 * [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
-* [Natural Language Processing](#natural-language-processing)
 * [Miscellaneous](#Miscellaneous)
 
 ### Example of MHDB
