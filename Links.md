@@ -11,11 +11,10 @@
   * [ontologies and reasoners](#ontologies-and-reasoners)
   * [graph analysis](#graph-analysis)
   * [linked data interfaces](#linked-data-interfaces)
-* [Natural Language Processing](#natural-language-processing)
-* [Probabilistic Programming](#probabilistic-programming)
-* [Text-based adventure games](#text-based-adventure-games)
 * [Cognitive Atlas](#cognitive-atlas)
 * [Child Mind Institute's Symptom checker](#symptom-checker)
+* [Natural Language Processing](#natural-language-processing)
+* [Probabilistic Programming](#probabilistic-programming)
 
 ### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
@@ -91,49 +90,31 @@
   - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
-
-### Natural Language Processing
-  - Natural Language Toolkit (NLTK)
-    - [NLTK Book](http://www.nltk.org/book/)
-    - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
-  - scikit-learn
-    - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-  - [FRED](http://wit.istc.cnr.it/stlab-tools/fred/demo/): tool for automatically producing RDF/OWL ontologies and linked data from natural language sentences
-
-### Probabilistic Programming
-  - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
-  - [Jupyter Notebook Viewer](http://nbviewer.jupyter.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Prologue/Prologue.ipynb)
-  - [Probabilistic Models of Cognition - 2nd Edition](https://probmods.org/)
-  - [SummerSchools – PPAML](http://ppaml.galois.com/wiki/wiki/SummerSchools)
-  - [Vikash Mansinghka on Probabilistic Programming for Augmented Intelligence — MIT Media Lab](https://www.media.mit.edu/videos/mansinghka-2016-03-15/)
-  - [The MIT Probabilistic Computing Project](http://probcomp.csail.mit.edu/readings/)
-  - [Picture: A Probabilistic Programming Language for Scene Perception](http://mrkulk.github.io/www_cvpr15/)
-  - [Welcome to CrossCat](http://probcomp.csail.mit.edu/crosscat/)
-  - [Venture -- a general-purpose probabilistic programming platform](http://probcomp.csail.mit.edu/venture/)
-  - [1512.05006v1.pdf](https://arxiv.org/pdf/1512.05006v1.pdf)
-  - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
-  - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
-
-### Text-based adventure games
-[_Children's Mental Health Choose Your Own Adventure_](https://curtpw.github.io/cyoa-mentalhealth/)
-
-_Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
-  - _Colossal Cave Adventure_
-    - [_Colossal Cave Adventure_](http://www.amc.com/shows/halt-and-catch-fire/colossal-cave-adventure/landing)
-  - _Thy Dungeonman_
-    - [_Thy Dungeonman_](http://www.homestarrunner.com/dungeonman.html)
-    - [_Thy Dungeonman II_](http://www.videlectrix.com/thydungeonman2.html)
-    - [_Thy Dungeonman 3_](http://www.homestarrunner.com/dman3.html)
-  - _Hugo's House of Horrors_
-    - [_Hugo's House of Horrors_](https://archive.org/details/msdos_Hugos_House_of_Horrors_1990)
-    - [_Hugo 2: Whodunit?_](https://archive.org/details/Hugo2Whodunit)
-    - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
-  - _The Oregon Trail_
-    - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
-
 ### Cognitive Atlas
 [Cognitive Atlas](https://www.cognitiveatlas.org/)
   - [Documentation](https://cogat-python.readthedocs.io/en/latest/)
 
 ### Child Mind Institute's Symptom checker
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
+
+### Miscellaneous
+  - Natural Language Processing
+    - Natural Language Toolkit (NLTK)
+      - [NLTK Book](http://www.nltk.org/book/)
+      - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
+    - scikit-learn
+      - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+    - [FRED](http://wit.istc.cnr.it/stlab-tools/fred/demo/): tool for automatically producing RDF/OWL ontologies and linked data from natural language sentences
+  - Probabilistic Programming
+    - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
+    - [Jupyter Notebook Viewer](http://nbviewer.jupyter.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Prologue/Prologue.ipynb)
+    - [Probabilistic Models of Cognition - 2nd Edition](https://probmods.org/)
+    - [SummerSchools – PPAML](http://ppaml.galois.com/wiki/wiki/SummerSchools)
+    - [Vikash Mansinghka on Probabilistic Programming for Augmented Intelligence — MIT Media Lab](https://www.media.mit.edu/videos/mansinghka-2016-03-15/)
+    - [The MIT Probabilistic Computing Project](http://probcomp.csail.mit.edu/readings/)
+    - [Picture: A Probabilistic Programming Language for Scene Perception](http://mrkulk.github.io/www_cvpr15/)
+    - [Welcome to CrossCat](http://probcomp.csail.mit.edu/crosscat/)
+    - [Venture -- a general-purpose probabilistic programming platform](http://probcomp.csail.mit.edu/venture/)
+    - [1512.05006v1.pdf](https://arxiv.org/pdf/1512.05006v1.pdf)
+    - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
+    - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
