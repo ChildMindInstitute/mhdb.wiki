@@ -46,8 +46,8 @@
   - [JSON-LD validator](https://json-ld.org/playground/)
   - RDF converters: [tarql](https://tarql.github.io/) (csv files [tested 2019-04]), [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html), and [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - RDF validator: 
-    - [Validata](https://www.w3.org/2015/03/ShExValidata/) -- online for smaller files
     - [TrueValidator](https://github.com/IDLabResearch/TurtleValidator) -- fast command-line tool
+    - [Validata](https://www.w3.org/2015/03/ShExValidata/) -- online for smaller files
     - [Book on validating RDF](http://book.validatingrdf.com/)
   - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
   - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
