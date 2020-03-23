@@ -1,6 +1,7 @@
 ### Table of Contents
 
 * [Linked data](#linked-data)
+  * [resources](#resources)
   * [learning](#learn)
   * [tools](#tools)
   * [vocabularies](#vocabularies)
