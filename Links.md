@@ -15,6 +15,8 @@
 
 ### Linked data
 
+#### [resources](https://github.com/semantalytics/awesome-semantic-web)
+
 #### learning
   - [Zotero public library](https://www.zotero.org/groups/2461213/linked-data)
   - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
