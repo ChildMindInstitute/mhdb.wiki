@@ -25,6 +25,7 @@
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
   - [How to Publish Linked Data on the Web](http://wifo5-03.informatik.uni-mannheim.de/bizer/pub/LinkedDataTutorial/)
   - [Best Practice Recipes for Publishing RDF Vocabularies](https://www.w3.org/TR/swbp-vocab-pub/)
+  - [LOD cloud images](https://lod-cloud.net/)
 
 #### tools
   - [Protégé](http://protege.stanford.edu/)
@@ -44,6 +45,7 @@
       - [Book on validating RDF](http://book.validatingrdf.com/)
     - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
     - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
+    - [d3-sparql](https://github.com/zazuko/d3-sparql): request data from SPARQL endpoints, visualize
 
 #### vocabularies
   - [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/)
@@ -60,6 +62,8 @@
   - [Bio2RDF](http://download.bio2rdf.org/files/release/3/release.html) biology ontologies, including [PubMed](http://download.bio2rdf.org/files/release/3/pubmed/pubmed.html)
   - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
   - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
+  - [ontology-development-kit](https://github.com/INCATools/ontology-development-kit/): initialize Git repo for managing ontologies
+  - [VOWL](http://vowl.visualdataweb.org/): Visualize OWL ontologies 
 
 #### putting rdf online
   - [Datahub](https://datahub.io/): find, share, and publish data
@@ -76,7 +80,7 @@
   - [International Image Interoperability Framework (IIIF)](http://iiif.io/)
     - Pan, zoom, highlight images; natively cooperates with LoD; used in Linked Canvas
   - [MusicBrainz test site](http://test.musicbrainz.org/)
-  - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
+  - [Wikibase](https://wikiba.se/) and [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
 ### Cognitive Atlas
